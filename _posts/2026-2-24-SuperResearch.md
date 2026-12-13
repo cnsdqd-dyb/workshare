@@ -4,7 +4,7 @@ project: superresearch
 title: 'Super Research: Answering Highly Complex Questions with Large Language Models through Super Deep and Super Wide Research'
 author: Yubo Dong, Nianhao You, Yuxuan Hou, Zixun Sun, Yue Zhang, Liang Zhang, Siyuan Zhao, Hehe Fan
 permalink: /2026/02/24/SuperResearch.html
-thumbnail: /assets/research/data_dist_01.webp
+thumbnail: /assets/figures/superresearch.webp
 description: Follow a research agent from its first query to a fully sourced report. A graph connects claims to their supporting evidence.
 tags:
 - SuperResearch

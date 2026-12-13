@@ -1,4 +1,7 @@
 messagesieve:
+  figure_alt: "Figure 2. MessageSieve selects full, partial or muted messages for the next agent."
+  figure_width: 1901
+  figure_height: 1038
   name: MessageSieve
   subtitle: Runtime Message Pruning for Accurate and Efficient LLM-Based Multi-Agent Communication
   authors: Nianhao You, Yubo Dong, Jun Wang, Hehe Fan, Yi Yang
@@ -24,6 +27,9 @@ messagesieve:
       doi = {10.18653/2026.emnlp-main.2179}
     }
 structsvg:
+  figure_alt: "StructSVG method diagram from the authors’ presentation. Planning, drafting and refinement."
+  figure_width: 1576
+  figure_height: 839
   name: StructSVG
   subtitle: Tree-Graph Guided Multi-Agent Text-to-SVG Generation
   authors: Zixun Sun, Yubo Dong, Hehe Fan
@@ -49,6 +55,9 @@ structsvg:
       doi = {10.1145/3829340.3842365}
     }
 superresearch:
+  figure_alt: "Figure 2. Super Research benchmark construction, evaluation flow and metrics."
+  figure_width: 1901
+  figure_height: 1088
   name: Super Research
   subtitle: Answering Highly Complex Questions with Large Language Models through Super Deep and Super Wide Research
   authors: Yubo Dong, Nianhao You, Yuxuan Hou, Zixun Sun, Yue Zhang, Liang Zhang, Siyuan Zhao, Hehe Fan
@@ -77,6 +86,9 @@ superresearch:
       url = {https://arxiv.org/abs/2603.00582}
     }
 structured:
+  figure_alt: "Figure 2. Step annotation, dependency computation and structure-aware optimization."
+  figure_width: 1901
+  figure_height: 1063
   name: Structured Reasoning
   subtitle: A Unified Framework for Efficiency and Explainability
   authors: Yubo Dong, Hehe Fan, Linchao Zhu, Yi Yang
@@ -105,6 +117,9 @@ structured:
       url = {https://proceedings.iclr.cc/paper_files/paper/2026/hash/ad5b3f324b24c17cdc2f3712298c76bd-Abstract-Conference.html}
     }
 hiloprune:
+  figure_alt: "Figure 2. Hierarchical token selection and attention-guided merging before pruning."
+  figure_width: 1901
+  figure_height: 924
   name: Hi-Lo Prune
   subtitle: Look at What You'll Lose before Pruning with Hierarchical Token Selection
   authors: Zixun Sun, Yubo Dong, Hehe Fan, Yi Yang
@@ -130,6 +145,9 @@ hiloprune:
       url = {https://openaccess.thecvf.com/content/CVPR2026/html/Sun_Hi-Lo_Prune_Look_at_What_Youll_Lose_before_Pruning_with_CVPR_2026_paper.html}
     }
 villager:
+  figure_alt: "Figure 2. The VillagerAgent task decomposer, agent controller and state manager."
+  figure_width: 1901
+  figure_height: 920
   name: VillagerAgent
   subtitle: A Graph-Based Multi-Agent Framework for Coordinating Complex Task Dependencies in Minecraft
   authors: Yubo Dong, Xukun Zhu, Zhengzhe Pan, Linchao Zhu, Yi Yang

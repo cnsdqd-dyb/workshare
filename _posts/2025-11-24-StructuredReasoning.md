@@ -4,7 +4,7 @@ project: structured
 title: 'Structured Reasoning for LLMs: A Unified Framework for Efficiency and Explainability'
 author: Yubo Dong, Hehe Fan, Linchao Zhu, Yi Yang
 permalink: /2025/11/24/StructuredReasoning.html
-thumbnail: /assets/research/pipeline.webp
+thumbnail: /assets/figures/structured.webp
 description: Which reasoning steps actually support the answer? Step labels and dependency graphs make it possible to trace their contributions.
 tags:
 - Structured Reasoning

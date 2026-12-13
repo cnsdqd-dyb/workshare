@@ -34,10 +34,8 @@ thumbnail: /assets/identity/share.png
       <p>Displacement-Guided Caching for Multimodal Flow Editing</p>
       <div class="actions"><a class="solid" href="dica/">View project <span>→</span></a><a href="dica/DiCa.pdf">Paper ↗</a></div>
     </div>
-    <a class="triptych" href="dica/#examples" aria-label="Compare DiCa edits across three modalities">
-      <figure><img src="dica/image-source.jpeg" alt="Rabbit wizard holding a crystal staff"><figcaption>Source</figcaption></figure>
-      <figure><img src="dica/tokens.png" alt="Selected tokens around the eyes"><figcaption>Token selection</figcaption></figure>
-      <figure><img src="dica/image-dica.png" alt="Edited rabbit with gold glasses"><figcaption>DiCa</figcaption></figure>
+    <a class="thumb" href="{{ '/assets/figures/dica.webp' | relative_url }}" target="_blank" rel="noopener" title="Open full-size figure">
+      <img src="{{ '/assets/figures/dica.webp' | relative_url }}" width="1900" height="686" alt="Figure 1. DiCa refresh locations and comparisons across image, video and 3D editing.">
     </a>
   </article>
 
@@ -45,7 +43,10 @@ thumbnail: /assets/identity/share.png
     {% for item in site.data.research %}
     {% assign work = item[1] %}
     <article class="entry" id="{% if item[0] == 'hiloprune' %}collaborations{% else %}{{ item[0] }}{% endif %}" data-groups="{{ work.groups }}">
-      <a class="thumb" href="{{ work.path | relative_url }}" aria-label="Explore {{ work.name }}"><img width="600" height="254" src="{{ '/assets/identity/' | relative_url }}{{ item[0] }}.{% if item[0] == 'structsvg' %}png{% else %}svg{% endif %}" alt="" loading="lazy"></a>
+      {% assign figure = '/assets/figures/' | append: item[0] | append: '.webp' | relative_url %}
+      <a class="thumb" href="{{ figure }}" target="_blank" rel="noopener" title="Open full-size figure">
+        <img src="{{ figure }}" width="{{ work.figure_width }}" height="{{ work.figure_height }}" alt="{{ work.figure_alt | escape }}" loading="lazy">
+      </a>
       <div class="entry-text">
         <div class="tag">{{ work.venue }} <b>·</b> {{ work.topic }}</div>
         <h3><a href="{{ work.path | relative_url }}">{{ work.name }} <span aria-hidden="true">↗</span></a></h3>

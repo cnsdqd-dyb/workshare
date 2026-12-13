@@ -4,7 +4,7 @@ project: messagesieve
 title: 'MessageSieve: Runtime Message Pruning for Accurate and Efficient LLM-Based Multi-Agent Communication'
 author: Nianhao You, Yubo Dong, Jun Wang, Hehe Fan, Yi Yang
 permalink: /messagesieve/
-thumbnail: /assets/research/ms-intro.webp
+thumbnail: /assets/figures/messagesieve.webp
 description: Decide what each agent needs to read before its next turn. Forward the full message, extract the useful evidence, or skip it.
 ---
 

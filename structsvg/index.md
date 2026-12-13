@@ -4,7 +4,7 @@ project: structsvg
 title: 'StructSVG: Tree-Graph Guided Multi-Agent Text-to-SVG Generation'
 author: Zixun Sun, Yubo Dong, Hehe Fan
 permalink: /structsvg/
-thumbnail: /assets/identity/structsvg.png
+thumbnail: /assets/figures/structsvg.webp
 description: Plan an illustration as a tree of parts. Specialist agents draw, check and refine the parts while keeping the SVG editable.
 ---
 
@@ -17,6 +17,8 @@ A balloon has an envelope, ropes and a basket. In StructSVG, the hierarchy recor
 Open an example to inspect the original vector artwork from the [StructSVG gallery](https://github.com/sealost/StructSVG/tree/main/assets/gallery).
 
 ## How the agents divide the work
+
+<figure class="plate"><a href="{{ '/assets/figures/structsvg.webp' | relative_url }}" target="_blank" rel="noopener" title="Open full-size figure"><img loading="lazy" src="{{ '/assets/figures/structsvg.webp' | relative_url }}" alt="StructSVG method diagram from the authors’ presentation. Planning, drafting and refinement."></a><figcaption>StructSVG method diagram from the authors’ presentation. Planning, drafting and refinement.</figcaption></figure>
 
 1. **Plan the illustration.** The coordinator and tree builder organize the prompt into parts and spatial constraints.
 2. **Draft alternatives.** The SVG engineer creates candidates with stable element identifiers that match the plan.

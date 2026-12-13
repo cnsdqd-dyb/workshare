@@ -4,7 +4,7 @@ project: villager
 title: 'VillagerAgent: A Graph-Based Multi-Agent Framework for Coordinating Complex Task Dependencies in Minecraft'
 author: Yubo Dong, Xukun Zhu, Zhengzhe Pan, Linchao Zhu, Yi Yang
 permalink: /2024/04/01/VillagerAgent.html
-thumbnail: /assets/img/VillagerAgent/framework.png
+thumbnail: /assets/figures/villager.webp
 description: Coordinate a team of agents in Minecraft. A task graph tells each agent what it can start and which steps must wait.
 tags:
 - VillagerAgent
