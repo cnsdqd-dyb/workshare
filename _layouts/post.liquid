@@ -1,9 +1,36 @@
 ---
 layout: portfolio
 ---
-<article class="article">
-<a class="back-link" href="{{ '/' | relative_url }}#projects">← All projects / WorkShare</a>
-<header class="article-header"><p class="eyebrow">Project note · {{ page.date | date: "%B %Y" }}</p><h1>{{ page.title }}</h1><span class="meta">{{ page.author }} · Zhejiang University</span></header>
-<div class="article-content">{{ content }}</div>
-<div class="article-end"><a href="{{ '/' | relative_url }}#projects">← Explore more projects</a><a href="https://github.com/cnsdqd-dyb">GitHub ↗</a></div>
+{% assign work = site.data.research[page.project] %}
+<article class="paper">
+  <header class="paper-head">
+    <a class="back-link" href="{{ '/' | relative_url }}#projects">← All projects</a>
+    <div class="tag">{{ work.venue }} <b>·</b> {{ work.topic }}</div>
+    <h1>{{ work.name }}{% if page.project == "structured" %} for LLMs{% endif %}</h1>
+    <p class="subtitle">{{ work.subtitle | escape }}</p>
+    <p class="credits">{{ work.authors | replace: 'Yubo Dong', '<strong>Yubo Dong</strong>' }}</p>
+    {% case page.project %}
+    {% when 'superresearch' %}<p class="affiliation">Zhejiang University · Ant Group · Correspondence to Hehe Fan</p>
+    {% when 'villager' %}<p class="affiliation">ReLER Lab · Zhejiang University</p>
+    {% when 'structured' %}<p class="affiliation">Zhejiang University</p>
+    {% endcase %}
+    <nav class="actions" aria-label="Project resources">
+      {% for link in work.links %}<a {% if forloop.first %}class="solid" {% endif %}href="{{ link.url }}">{{ link.label | escape }} ↗</a>{% endfor %}
+      <a href="#citation">Cite ↓</a>
+    </nav>
+  </header>
+  <div class="article-content">
+    {{ content }}
+    <section id="citation">
+      <div class="cite-bar"><h2>Citation</h2><button type="button" class="copy-bib" hidden>Copy BibTeX</button></div>
+      <pre><code id="bibtex">{{ work.bib | escape }}</code></pre>
+    </section>
+  </div>
+  <div class="article-end"><a href="{{ '/' | relative_url }}#projects">← All projects</a>
+    {% for item in site.data.research %}
+      {% if item[0] == page.project %}{% assign next_index = forloop.index %}{% endif %}
+    {% endfor %}
+    {% for item in site.data.research %}{% if forloop.index0 == next_index %}<a href="{{ item[1].path | relative_url }}">Next · {{ item[1].name }} →</a>{% endif %}{% endfor %}
+    {% if next_index == site.data.research.size %}<a href="{{ '/dica/' | relative_url }}">Next · DiCa →</a>{% endif %}
+  </div>
 </article>

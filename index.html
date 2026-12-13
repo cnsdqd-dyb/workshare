@@ -1,23 +1,35 @@
 ---
 layout: portfolio
-title: Research & Projects
-description: "Yubo Dong’s research at Zhejiang University on reasoning, multi-agent collaboration and efficient multimodal models."
-thumbnail: /dica/poster.jpg
+landing: true
+title: Agents & Acceleration
+description: "Yubo Dong at Zhejiang University. Research on AI agents, structured reasoning and efficient multimodal inference."
+thumbnail: /assets/identity/share.png
 ---
 <section class="intro" id="about">
-  <div>
-    <p class="kicker"><i></i>Zhejiang University · AI Research</p>
-    <h1>Yubo Dong<span lang="zh">董玉博</span></h1>
-    <p class="lede">I study how AI systems reason through complex questions, work together, and edit images, video and 3D objects efficiently.</p>
-    <a class="down" href="#projects">Explore projects ↓</a>
+  <div class="lead">
+    <p class="kicker"><i></i>Zhejiang University</p>
+    <h1><img src="{{ '/assets/identity/signature.svg' | relative_url }}" alt="Yubo Dong · 董玉博" width="652" height="96"></h1>
+    <p class="focus">Agents <em>&amp;</em> Acceleration</p>
+    <p class="lede">I study how AI agents reason and work together, and how to make communication and multimodal inference more efficient.</p>
   </div>
-  <img class="flow" src="{{ '/assets/img/flow.svg' | relative_url }}" alt="" width="572" height="365">
+  <div class="ambient">
+    <canvas id="stream" aria-hidden="true"></canvas>
+    <button type="button" id="motion" aria-label="Pause background animation" hidden><span></span></button>
+  </div>
 </section>
 <section id="projects" aria-labelledby="collection">
-  <div class="rule"><h2 id="collection">Selected projects <sup>05</sup></h2><span>2024 — 2026</span></div>
-  <article class="spot">
+  <div class="rule">
+    <h2 id="collection">Selected projects <sup id="total" aria-live="polite">07</sup></h2>
+    <div role="group" class="filters" aria-label="Filter research by topic" hidden>
+      <button data-group="all" aria-pressed="true">All</button>
+      <button data-group="agents" aria-pressed="false">Agents</button>
+      <button data-group="acceleration" aria-pressed="false">Acceleration</button>
+      <button data-group="reasoning" aria-pressed="false">Reasoning</button>
+    </div>
+  </div>
+  <article class="spot" data-groups="acceleration">
     <div class="copy">
-      <div class="tag">Latest preprint <b>·</b> 2026</div>
+      <div class="tag">Preprint 2026 <b>·</b> Acceleration</div>
       <h3><a href="dica/">DiCa</a></h3>
       <p>Displacement-Guided Caching for Multimodal Flow Editing</p>
       <div class="actions"><a class="solid" href="dica/">View project <span>→</span></a><a href="dica/DiCa.pdf">Paper ↗</a></div>
@@ -28,45 +40,22 @@ thumbnail: /dica/poster.jpg
       <figure><img src="dica/image-dica.png" alt="Edited rabbit with gold glasses"><figcaption>DiCa</figcaption></figure>
     </a>
   </article>
+
   <div class="catalog">
-    <article class="entry">
-      <a class="thumb" aria-label="Structured Reasoning project note" href="{{ '/2025/11/24/StructuredReasoning.html' | relative_url }}"><img src="assets/img/thumbnails/structured-reasoning.webp" alt="" loading="lazy"></a>
-      <div>
-        <div class="tag">ICLR 2026 <b>·</b> Reasoning</div>
-        <h3><a href="{{ '/2025/11/24/StructuredReasoning.html' | relative_url }}">Structured Reasoning</a></h3>
-        <p>Trace the dependencies between reasoning steps with 23 cognitive tags, then use the graph to guide optimization.</p>
-        <div class="actions"><a class="note" href="{{ '/2025/11/24/StructuredReasoning.html' | relative_url }}">Project note →</a><a href="https://cnsdqd-dyb.github.io/Enhancing-Large-Language-Models-through-Structured-Reasoning/">Project &amp; demo ↗</a><a href="https://huggingface.co/datasets/FreeFrank/Structured-Reasoning">Dataset ↗</a></div>
+    {% for item in site.data.research %}
+    {% assign work = item[1] %}
+    <article class="entry" id="{% if item[0] == 'hiloprune' %}collaborations{% else %}{{ item[0] }}{% endif %}" data-groups="{{ work.groups }}">
+      <a class="thumb" href="{{ work.path | relative_url }}" aria-label="Explore {{ work.name }}"><img width="600" height="254" src="{{ '/assets/identity/' | relative_url }}{{ item[0] }}.{% if item[0] == 'structsvg' %}png{% else %}svg{% endif %}" alt="" loading="lazy"></a>
+      <div class="entry-text">
+        <div class="tag">{{ work.venue }} <b>·</b> {{ work.topic }}</div>
+        <h3><a href="{{ work.path | relative_url }}">{{ work.name }} <span aria-hidden="true">↗</span></a></h3>
+        <p>{{ work.summary }}</p>
+      </div>
+      <div class="actions">
+        <a class="note" href="{{ work.path | relative_url }}">Project →</a>
+        {% for link in work.links %}{% unless link.label == 'PDF' or link.label == 'Demos' or link.label == 'Supplement' or link.label == 'arXiv' or link.label == 'Project' %}<a href="{{ link.url }}">{{ link.label | escape }} ↗</a>{% endunless %}{% endfor %}
       </div>
     </article>
-    <article class="entry">
-      <a class="thumb" aria-label="Super Research project note" href="{{ '/2026/02/24/SuperResearch.html' | relative_url }}"><img src="assets/img/thumbnails/super-research.webp" alt="" loading="lazy"></a>
-      <div>
-        <div class="tag">2026 <b>·</b> Benchmark</div>
-        <h3><a href="{{ '/2026/02/24/SuperResearch.html' | relative_url }}">Super Research</a></h3>
-        <p>How deeply can an AI investigate a question? A graph of evidence links each conclusion back to the sources that support it.</p>
-        <div class="actions"><a class="note" href="{{ '/2026/02/24/SuperResearch.html' | relative_url }}">Project note →</a><a href="https://cnsdqd-dyb.github.io/Super-Research-Benchmark/">Project &amp; leaderboard ↗</a></div>
-      </div>
-    </article>
-    <article class="entry">
-      <a class="thumb" aria-label="VillagerAgent project note" href="{{ '/2024/04/01/VillagerAgent.html' | relative_url }}"><img src="assets/img/thumbnails/villager-agent.webp" alt="" loading="lazy"></a>
-      <div>
-        <div class="tag">ACL 2024 <b>·</b> Multi-agent systems</div>
-        <h3><a href="{{ '/2024/04/01/VillagerAgent.html' | relative_url }}">VillagerAgent</a></h3>
-        <p>Agents coordinate building, cooking and escape-room tasks in Minecraft by tracking which steps depend on one another.</p>
-        <div class="actions"><a class="note" href="{{ '/2024/04/01/VillagerAgent.html' | relative_url }}">Project note →</a><a href="https://github.com/cnsdqd-dyb/VillagerAgent-Minecraft-multiagent-framework">Code &amp; benchmark ↗</a></div>
-      </div>
-    </article>
-  </div>
-  <div id="collaborations" class="rule"><h2>Collaborative research</h2></div>
-  <div class="catalog">
-    <article class="entry">
-      <a class="thumb" aria-label="Hi-Lo Prune project note" href="{{ '/2026/06/01/HiLoPrune.html' | relative_url }}"><svg viewBox="0 0 560 330" role="img" aria-labelledby="hilo-visual-title" xmlns="http://www.w3.org/2000/svg"><title id="hilo-visual-title">Hi-Lo Prune concept: select, transfer information, then prune visual tokens</title><rect width="560" height="330" rx="10" fill="#f6f4ef"/><g font-family="system-ui, sans-serif" fill="#242723"><text x="32" y="43" font-size="13" letter-spacing="2">KEEP THE INFORMATION.</text><text x="32" y="81" font-size="28">Then reduce the tokens.</text><g fill="#ced7c8"><rect x="32" y="122" width="42" height="42" rx="6"/><rect x="82" y="122" width="42" height="42" rx="6"/><rect x="132" y="122" width="42" height="42" rx="6"/><rect x="32" y="172" width="42" height="42" rx="6"/><rect x="82" y="172" width="42" height="42" rx="6"/><rect x="132" y="172" width="42" height="42" rx="6"/></g><g fill="#334b3b"><rect x="242" y="122" width="42" height="42" rx="6"/><rect x="292" y="172" width="42" height="42" rx="6"/><rect x="430" y="122" width="42" height="42" rx="6"/><rect x="480" y="172" width="42" height="42" rx="6"/></g><g fill="#e1b79f"><rect x="292" y="122" width="42" height="42" rx="6"/><rect x="242" y="172" width="42" height="42" rx="6"/></g><g stroke="#a44726" stroke-width="2" fill="none"><path d="M187 165h35m-8-6 8 6-8 6"/><path d="M354 165h52m-8-6 8 6-8 6"/><path d="M312 142q-26 0-38 6m38 40q-26 0-38-10"/></g><g font-size="14"><text x="32" y="250">01 / Select</text><text x="242" y="250">02 / Fuse</text><text x="430" y="250">03 / Prune</text></g><text x="32" y="298" font-size="12" fill="#63665f">Concept sketch · Hi-Lo Prune / CVPR 2026</text></g></svg></a>
-      <div>
-        <div class="tag">CVPR 2026 <b>·</b> Vision & language</div>
-        <h3><a href="{{ '/2026/06/01/HiLoPrune.html' | relative_url }}">Hi-Lo Prune</a></h3>
-        <p>Select visual tokens at two levels of detail and transfer their information before pruning.</p><p class="byline">Zixun Sun, Yubo Dong, Hehe Fan, Yi Yang</p>
-        <div class="actions"><a class="note" href="{{ '/2026/06/01/HiLoPrune.html' | relative_url }}">Project note →</a><a href="https://openaccess.thecvf.com/content/CVPR2026/html/Sun_Hi-Lo_Prune_Look_at_What_Youll_Lose_before_Pruning_with_CVPR_2026_paper.html">CVPR paper ↗</a><a href="https://github.com/sealost/Hi-Lo_Prune">Repository ↗</a></div>
-      </div>
-    </article>
+    {% endfor %}
   </div>
 </section>

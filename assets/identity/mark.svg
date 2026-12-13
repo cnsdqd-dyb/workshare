@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 118 82" role="img" aria-label="WorkShare"><title>WorkShare</title>
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#6eafff"/><stop offset="1" stop-color="#264de7"/></linearGradient>
+<linearGradient id="edge" x1=".5" y1="0" x2=".5" y2="1"><stop stop-color="#112678"/><stop offset="1" stop-color="#3051dc"/></linearGradient>
+<linearGradient id="fold" x1=".15" y1="1" x2=".85" y2="0"><stop stop-color="#1834c0"/><stop offset=".55" stop-color="#366bff"/><stop offset="1" stop-color="#55afff"/></linearGradient>
+</defs>
+<path fill="url(#edge)" d="M1 18h20l12 57H16Q13 75 12 71Z"/>
+<path fill="url(#sky)" d="M13 73 43 19Q44 17 47 17H65L34 73Q33 75 30 75H16Q14 75 13 73Z"/>
+<path fill="url(#edge)" d="M45 18Q46 17 48 17H65L77 75H60Q57 75 56 72Z"/>
+<path fill="url(#fold)" d="M57 73 82 28H103L78 73Q77 75 74 75H60Q58 75 57 73Z"/>
+<path fill="#3584ff" d="M86 21 95 5H116L107 21Z"/>
+</svg>

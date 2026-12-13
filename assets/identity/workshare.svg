@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 618 94" role="img" aria-label="WorkShare"><title>WorkShare</title>
+<g transform="translate(1 6)"><defs>
+<linearGradient id="sky" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#6eafff"/><stop offset="1" stop-color="#264de7"/></linearGradient>
+<linearGradient id="edge" x1=".5" y1="0" x2=".5" y2="1"><stop stop-color="#112678"/><stop offset="1" stop-color="#3051dc"/></linearGradient>
+<linearGradient id="fold" x1=".15" y1="1" x2=".85" y2="0"><stop stop-color="#1834c0"/><stop offset=".55" stop-color="#366bff"/><stop offset="1" stop-color="#55afff"/></linearGradient>
+</defs>
+<path fill="url(#edge)" d="M1 18h20l12 57H16Q13 75 12 71Z"/>
+<path fill="url(#sky)" d="M13 73 43 19Q44 17 47 17H65L34 73Q33 75 30 75H16Q14 75 13 73Z"/>
+<path fill="url(#edge)" d="M45 18Q46 17 48 17H65L77 75H60Q57 75 56 72Z"/>
+<path fill="url(#fold)" d="M57 73 82 28H103L78 73Q77 75 74 75H60Q58 75 57 73Z"/>
+<path fill="#3584ff" d="M86 21 95 5H116L107 21Z"/></g>
+<g fill="#121c34" fill-rule="evenodd" transform="translate(139 8)"><path transform="translate(0)" d="M0 4H13L26 55 40 4H50L63 55 76 4H88L69 73H58L45 24 31 73H19Z"/>
+<path transform="translate(84)" d="M27 22C11 22 1 33 1 48S12 74 27 74 53 63 53 48 43 22 27 22ZM27 32C36 32 42 39 42 48S36 64 27 64 12 57 12 48 18 32 27 32Z"/>
+<path transform="translate(140)" d="M2 23H13V32Q19 21 34 22V34Q13 32 13 52V73H2Z"/>
+<path transform="translate(176)" d="M2 2H13V44L34 23H48L27 44 50 73H36L19 51 13 57V73H2Z"/>
+<path transform="translate(227)" d="M54 14L46 22Q38 13 26 13C10 13 8 28 24 31L36 34Q56 38 56 54C56 78 18 82 1 62L9 54C22 68 44 66 44 54Q44 47 32 44L21 41Q3 37 3 22C3 1 36-5 54 14Z"/>
+<path transform="translate(288)" d="M2 2H13V30Q18 22 29 22Q48 22 48 43V73H37V45Q37 32 26 32Q13 32 13 47V73H2Z"/>
+<path transform="translate(340)" d="M4 30Q13 22 25 22Q46 22 46 42V73H36V67Q30 74 19 74C-6 74-7 42 20 42H35Q35 25 10 38ZM35 50H22C8 50 8 65 21 65Q35 65 35 50Z"/>
+<path transform="translate(391)" d="M2 23H13V32Q19 21 34 22V34Q13 32 13 52V73H2Z"/>
+<path transform="translate(425)" d="M51 52H12C14 66 32 69 42 58L49 65Q41 74 27 74C12 74 1 63 1 48S11 22 26 22Q52 22 51 52ZM12 43H40C38 27 15 27 12 43Z"/>
+</g>
+</svg>
