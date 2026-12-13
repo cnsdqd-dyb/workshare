@@ -1,29 +1,72 @@
 ---
 layout: portfolio
 title: Research & Projects
-description: "Yubo Dong's research on structured reasoning, autonomous research, and multi-agent collaboration. Explore papers, datasets, demos, and project notes."
+description: "Yubo Dong’s research at Zhejiang University on reasoning, multi-agent collaboration and efficient multimodal models."
+thumbnail: /dica/poster.jpg
 ---
-<section class="hero">
-<div><p class="eyebrow">Yubo Dong / Research portfolio</p><h1>Reasoning.<br>Research.<br><em>Collaboration.</em></h1></div>
-<div class="hero-note"><p>I study how language models reason, investigate complex questions, and work together, alongside collaborative work on efficient multimodal models. Here I share the projects, ideas, and tools behind that research.</p><span class="author">Yubo Dong · 董玉博</span><span class="meta">Zhejiang University · Reasoning &amp; multimodal AI</span></div>
+<section class="intro" id="about">
+  <div>
+    <p class="kicker"><i></i>Zhejiang University · AI Research</p>
+    <h1>Yubo Dong<span lang="zh">董玉博</span></h1>
+    <p class="lede">I study how AI systems reason through complex questions, work together, and edit images, video and 3D objects efficiently.</p>
+    <a class="down" href="#projects">Explore projects ↓</a>
+  </div>
+  <img class="flow" src="{{ '/assets/img/flow.svg' | relative_url }}" alt="" width="572" height="365">
 </section>
-<section id="projects" aria-labelledby="projects-title">
-<div class="section-heading"><h2 id="projects-title">Selected projects</h2><span>2024 — 2026</span></div>
-<div class="project-grid">
-<article class="project featured">
-<div class="project-body"><span class="label">ICLR 2026</span><span class="project-type">Reasoning / Reinforcement learning</span><h3>Structured Reasoning</h3><p>A step-level view of language model reasoning. Cognitive tags and dependency graphs make reasoning traces easier to analyze, with MaxFlow and LCS guiding structure-aware optimization.</p><div class="project-links"><a class="button" href="{{ '/2025/11/24/StructuredReasoning.html' | relative_url }}">Read the project note →</a><a href="https://cnsdqd-dyb.github.io/Enhancing-Large-Language-Models-through-Structured-Reasoning/">Project &amp; demo ↗</a><a href="https://huggingface.co/datasets/FreeFrank/Structured-Reasoning">Dataset ↗</a></div><span class="release-note">516 public examples · 23 cognitive step types · MIT dataset</span></div>
-<a class="project-image" href="{{ '/2025/11/24/StructuredReasoning.html' | relative_url }}" aria-label="Read about Structured Reasoning"><img src="{{ '/assets/img/thumbnails/structured-reasoning.webp' | relative_url }}" alt="Structured Reasoning pipeline: step annotation, dependency computation, and graph optimization" width="2048" height="1129" fetchpriority="high"></a>
-</article>
-<article class="project"><a class="project-image" href="{{ '/2026/02/24/SuperResearch.html' | relative_url }}" aria-label="Read about Super Research"><img src="{{ '/assets/img/thumbnails/super-research.webp' | relative_url }}" alt="Super Research benchmark overview" loading="lazy"></a><div class="project-body"><span class="label">2026</span><span class="project-type">Autonomous research / Benchmark</span><h3>Super Research</h3><p>Evaluating complex research through deep investigation, wide retrieval, and graph-anchored auditing of evidence and conclusions.</p><div class="project-links"><a class="button" href="{{ '/2026/02/24/SuperResearch.html' | relative_url }}">Read the project note →</a><a href="https://cnsdqd-dyb.github.io/Super-Research-Benchmark/">Project &amp; leaderboard ↗</a></div></div></article>
-<article class="project"><a class="project-image" href="{{ '/2024/04/01/VillagerAgent.html' | relative_url }}" aria-label="Read about VillagerAgent"><img src="{{ '/assets/img/thumbnails/villager-agent.webp' | relative_url }}" alt="VillagerBench Minecraft collaboration tasks" loading="lazy"></a><div class="project-body"><span class="label">ACL 2024</span><span class="project-type">Multi-agent systems / Minecraft</span><h3>VillagerAgent</h3><p>A graph-based framework for coordinating complex task dependencies. VillagerBench tests teamwork through building, cooking, and escape-room challenges.</p><div class="project-links"><a class="button" href="{{ '/2024/04/01/VillagerAgent.html' | relative_url }}">Read the project note →</a><a href="https://github.com/cnsdqd-dyb/VillagerAgent-Minecraft-multiagent-framework">Code &amp; benchmark ↗</a></div></div></article>
-</div></section>
-
-<section id="collaborations" aria-labelledby="collaborations-title" style="margin-top:48px">
-<div class="section-heading"><h2 id="collaborations-title">Collaborative research</h2><span>Vision &amp; language</span></div>
-<article class="project featured">
-<div class="project-body"><span class="label">CVPR 2026</span><span class="project-type">Multimodal models / Efficiency</span><h3>Hi-Lo Prune</h3><p>Look at what you'll lose before pruning. A training-free approach that selects visual tokens hierarchically and transfers their information before removing them.</p><p class="meta">Zixun Sun, <strong>Yubo Dong</strong>, Hehe Fan, Yi Yang</p><div class="project-links"><a class="button" href="{{ '/2026/06/01/HiLoPrune.html' | relative_url }}">Read the project note →</a><a href="https://openaccess.thecvf.com/content/CVPR2026/html/Sun_Hi-Lo_Prune_Look_at_What_Youll_Lose_before_Pruning_with_CVPR_2026_paper.html">CVPR paper ↗</a><a href="https://github.com/sealost/Hi-Lo_Prune">Repository ↗</a></div><span class="release-note">Training-free visual token pruning · Coarse-to-fine selection</span></div>
-<a class="project-image" href="{{ '/2026/06/01/HiLoPrune.html' | relative_url }}" aria-label="Read about Hi-Lo Prune">
-<svg viewBox="0 0 560 330" role="img" aria-labelledby="hilo-visual-title" xmlns="http://www.w3.org/2000/svg"><title id="hilo-visual-title">Hi-Lo Prune concept: select, transfer information, then prune visual tokens</title><rect width="560" height="330" rx="10" fill="#f6f4ef"/><g font-family="system-ui, sans-serif" fill="#242723"><text x="32" y="43" font-size="13" letter-spacing="2">KEEP THE INFORMATION.</text><text x="32" y="81" font-size="28">Then reduce the tokens.</text><g fill="#ced7c8"><rect x="32" y="122" width="42" height="42" rx="6"/><rect x="82" y="122" width="42" height="42" rx="6"/><rect x="132" y="122" width="42" height="42" rx="6"/><rect x="32" y="172" width="42" height="42" rx="6"/><rect x="82" y="172" width="42" height="42" rx="6"/><rect x="132" y="172" width="42" height="42" rx="6"/></g><g fill="#334b3b"><rect x="242" y="122" width="42" height="42" rx="6"/><rect x="292" y="172" width="42" height="42" rx="6"/><rect x="430" y="122" width="42" height="42" rx="6"/><rect x="480" y="172" width="42" height="42" rx="6"/></g><g fill="#e1b79f"><rect x="292" y="122" width="42" height="42" rx="6"/><rect x="242" y="172" width="42" height="42" rx="6"/></g><g stroke="#a44726" stroke-width="2" fill="none"><path d="M187 165h35m-8-6 8 6-8 6"/><path d="M354 165h52m-8-6 8 6-8 6"/><path d="M312 142q-26 0-38 6m38 40q-26 0-38-10"/></g><g font-size="14"><text x="32" y="250">01 / Select</text><text x="242" y="250">02 / Fuse</text><text x="430" y="250">03 / Prune</text></g><text x="32" y="298" font-size="12" fill="#63665f">Concept sketch · Hi-Lo Prune / CVPR 2026</text></g></svg>
-</a></article></section>
-
-<section id="about" class="about" aria-labelledby="about-title"><div><p class="eyebrow">Behind the projects</p><h2 id="about-title">From ideas<br>to open research.</h2></div><div><p>My research connects structured reasoning with autonomous investigation and multi-agent collaboration. My collaborative work also explores efficient vision-language models. WorkShare brings together the motivation, visual explanations, and resources for each project.</p><p>Explore the project notes for a closer look at the methods, or visit the dedicated websites for demos and benchmarks.</p><a href="https://github.com/cnsdqd-dyb">Follow the work on GitHub ↗</a></div></section>
+<section id="projects" aria-labelledby="collection">
+  <div class="rule"><h2 id="collection">Selected projects <sup>05</sup></h2><span>2024 — 2026</span></div>
+  <article class="spot">
+    <div class="copy">
+      <div class="tag">Latest preprint <b>·</b> 2026</div>
+      <h3><a href="dica/">DiCa</a></h3>
+      <p>Displacement-Guided Caching for Multimodal Flow Editing</p>
+      <div class="actions"><a class="solid" href="dica/">View project <span>→</span></a><a href="dica/DiCa.pdf">Paper ↗</a></div>
+    </div>
+    <a class="triptych" href="dica/#examples" aria-label="Compare DiCa edits across three modalities">
+      <figure><img src="dica/image-source.jpeg" alt="Rabbit wizard holding a crystal staff"><figcaption>Source</figcaption></figure>
+      <figure><img src="dica/tokens.png" alt="Selected tokens around the eyes"><figcaption>Token selection</figcaption></figure>
+      <figure><img src="dica/image-dica.png" alt="Edited rabbit with gold glasses"><figcaption>DiCa</figcaption></figure>
+    </a>
+  </article>
+  <div class="catalog">
+    <article class="entry">
+      <a class="thumb" aria-label="Structured Reasoning project note" href="{{ '/2025/11/24/StructuredReasoning.html' | relative_url }}"><img src="assets/img/thumbnails/structured-reasoning.webp" alt="" loading="lazy"></a>
+      <div>
+        <div class="tag">ICLR 2026 <b>·</b> Reasoning</div>
+        <h3><a href="{{ '/2025/11/24/StructuredReasoning.html' | relative_url }}">Structured Reasoning</a></h3>
+        <p>Trace the dependencies between reasoning steps with 23 cognitive tags, then use the graph to guide optimization.</p>
+        <div class="actions"><a class="note" href="{{ '/2025/11/24/StructuredReasoning.html' | relative_url }}">Project note →</a><a href="https://cnsdqd-dyb.github.io/Enhancing-Large-Language-Models-through-Structured-Reasoning/">Project &amp; demo ↗</a><a href="https://huggingface.co/datasets/FreeFrank/Structured-Reasoning">Dataset ↗</a></div>
+      </div>
+    </article>
+    <article class="entry">
+      <a class="thumb" aria-label="Super Research project note" href="{{ '/2026/02/24/SuperResearch.html' | relative_url }}"><img src="assets/img/thumbnails/super-research.webp" alt="" loading="lazy"></a>
+      <div>
+        <div class="tag">2026 <b>·</b> Benchmark</div>
+        <h3><a href="{{ '/2026/02/24/SuperResearch.html' | relative_url }}">Super Research</a></h3>
+        <p>How deeply can an AI investigate a question? A graph of evidence links each conclusion back to the sources that support it.</p>
+        <div class="actions"><a class="note" href="{{ '/2026/02/24/SuperResearch.html' | relative_url }}">Project note →</a><a href="https://cnsdqd-dyb.github.io/Super-Research-Benchmark/">Project &amp; leaderboard ↗</a></div>
+      </div>
+    </article>
+    <article class="entry">
+      <a class="thumb" aria-label="VillagerAgent project note" href="{{ '/2024/04/01/VillagerAgent.html' | relative_url }}"><img src="assets/img/thumbnails/villager-agent.webp" alt="" loading="lazy"></a>
+      <div>
+        <div class="tag">ACL 2024 <b>·</b> Multi-agent systems</div>
+        <h3><a href="{{ '/2024/04/01/VillagerAgent.html' | relative_url }}">VillagerAgent</a></h3>
+        <p>Agents coordinate building, cooking and escape-room tasks in Minecraft by tracking which steps depend on one another.</p>
+        <div class="actions"><a class="note" href="{{ '/2024/04/01/VillagerAgent.html' | relative_url }}">Project note →</a><a href="https://github.com/cnsdqd-dyb/VillagerAgent-Minecraft-multiagent-framework">Code &amp; benchmark ↗</a></div>
+      </div>
+    </article>
+  </div>
+  <div id="collaborations" class="rule"><h2>Collaborative research</h2></div>
+  <div class="catalog">
+    <article class="entry">
+      <a class="thumb" aria-label="Hi-Lo Prune project note" href="{{ '/2026/06/01/HiLoPrune.html' | relative_url }}"><svg viewBox="0 0 560 330" role="img" aria-labelledby="hilo-visual-title" xmlns="http://www.w3.org/2000/svg"><title id="hilo-visual-title">Hi-Lo Prune concept: select, transfer information, then prune visual tokens</title><rect width="560" height="330" rx="10" fill="#f6f4ef"/><g font-family="system-ui, sans-serif" fill="#242723"><text x="32" y="43" font-size="13" letter-spacing="2">KEEP THE INFORMATION.</text><text x="32" y="81" font-size="28">Then reduce the tokens.</text><g fill="#ced7c8"><rect x="32" y="122" width="42" height="42" rx="6"/><rect x="82" y="122" width="42" height="42" rx="6"/><rect x="132" y="122" width="42" height="42" rx="6"/><rect x="32" y="172" width="42" height="42" rx="6"/><rect x="82" y="172" width="42" height="42" rx="6"/><rect x="132" y="172" width="42" height="42" rx="6"/></g><g fill="#334b3b"><rect x="242" y="122" width="42" height="42" rx="6"/><rect x="292" y="172" width="42" height="42" rx="6"/><rect x="430" y="122" width="42" height="42" rx="6"/><rect x="480" y="172" width="42" height="42" rx="6"/></g><g fill="#e1b79f"><rect x="292" y="122" width="42" height="42" rx="6"/><rect x="242" y="172" width="42" height="42" rx="6"/></g><g stroke="#a44726" stroke-width="2" fill="none"><path d="M187 165h35m-8-6 8 6-8 6"/><path d="M354 165h52m-8-6 8 6-8 6"/><path d="M312 142q-26 0-38 6m38 40q-26 0-38-10"/></g><g font-size="14"><text x="32" y="250">01 / Select</text><text x="242" y="250">02 / Fuse</text><text x="430" y="250">03 / Prune</text></g><text x="32" y="298" font-size="12" fill="#63665f">Concept sketch · Hi-Lo Prune / CVPR 2026</text></g></svg></a>
+      <div>
+        <div class="tag">CVPR 2026 <b>·</b> Vision & language</div>
+        <h3><a href="{{ '/2026/06/01/HiLoPrune.html' | relative_url }}">Hi-Lo Prune</a></h3>
+        <p>Select visual tokens at two levels of detail and transfer their information before pruning.</p><p class="byline">Zixun Sun, Yubo Dong, Hehe Fan, Yi Yang</p>
+        <div class="actions"><a class="note" href="{{ '/2026/06/01/HiLoPrune.html' | relative_url }}">Project note →</a><a href="https://openaccess.thecvf.com/content/CVPR2026/html/Sun_Hi-Lo_Prune_Look_at_What_Youll_Lose_before_Pruning_with_CVPR_2026_paper.html">CVPR paper ↗</a><a href="https://github.com/sealost/Hi-Lo_Prune">Repository ↗</a></div>
+      </div>
+    </article>
+  </div>
+</section>

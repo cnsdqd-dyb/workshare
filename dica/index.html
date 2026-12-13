@@ -1,0 +1,55 @@
+---
+layout: portfolio
+title: "DiCa · Displacement-Guided Caching for Multimodal Flow Editing"
+description: "DiCa uses source–target displacement to select which tokens to refresh during image, video and native 3D editing."
+thumbnail: /dica/poster.jpg
+permalink: /dica/
+---
+<article class="study">
+<header class="mast">
+  <p class="kicker"><i></i>Preprint · 2026</p>
+  <h1><span>DiCa</span>Displacement&#8209;Guided Caching<br> for Multimodal Flow Editing</h1>
+  <p class="authors"><span>Yubo Dong<sup>1</sup></span> <span>Xu Jingran<sup>2</sup></span> <span>Liang Zhang<sup>2</sup></span> <span>Linjian Mo<sup>2</sup></span> <span>Hehe Fan<sup>1</sup></span></p>
+  <p class="institutes"><span><sup>1</sup>Zhejiang University</span> <span><sup>2</sup>Ant Group</span></p>
+  <nav class="actions" aria-label="Paper resources">
+    <a class="solid" href="DiCa.pdf">Download PDF ↓</a><a href="#video">▶ Video</a><a href="#abstract">Abstract</a><a href="#results">Results</a>
+  </nav>
+</header>
+<section class="lab" id="examples" aria-label="Editing examples">
+  <div class="switch" role="group" aria-label="Editing modality">
+    <button aria-pressed="true">Image</button><button aria-pressed="false">Video</button><button aria-pressed="false">Native 3D</button>
+  </div>
+  <div aria-live="polite">
+    <p id="prompt">“Add round gold glasses to the rabbit wizard.”</p>
+    <div class="samples">
+      <figure><img src="image-source.jpeg" alt="Source rabbit wizard"><figcaption>Source</figcaption></figure>
+      <figure><img src="image-cache.jpeg" alt="Cache baseline edit"><figcaption>Cache</figcaption></figure>
+      <figure><img src="image-dica.png" alt="Edit with DiCa"><figcaption>+ DiCa</figcaption></figure>
+      <figure><img src="image-dense.jpeg" alt="Uncached reference edit"><figcaption>Uncached</figcaption></figure>
+    </div>
+    <p class="detail">Compare the shape of the glasses and the texture of the fur around the eyes.</p>
+  </div>
+</section>
+<section class="part" id="abstract"><h2>Abstract</h2><div><p>Training-free flow editing modifies images, videos, and 3D assets from human instructions without model finetuning. Despite its flexibility, simultaneously evaluating coupled source and target trajectories requires substantial computational overhead. While generation-oriented refresh methods do not explicitly account for the relative evolution of these trajectories, we introduce DiCa (Displacement-Guided Caching), which is built upon the principle of relative displacement anchoring. Specifically, DiCa prioritizes tokens by their net editing-state displacement since the most recent full refresh. At partial-refresh steps, sharing top-K displacement indices across branches concentrates computation on actively edited regions and minimizes the residual displacement energy of unrefreshed tokens. Moreover, DiCa requires no attention-map extraction, integrating into diverse caching hosts with low extra overhead. Experiments across image, video, and 3D editing benchmarks show that DiCa consistently reduces latent and perceptual errors from uncached outputs when integrated with ToCa, DuCa, RAS and BiGain, and transfers to other flow editing methods.</p></div></section>
+<section class="part" id="video"><h2>Video</h2><div>
+  <video controls preload="none" playsinline poster="poster.jpg" aria-label="DiCa overview with on-screen captions" src="overview.mp4"></video>
+  <div class="chapters"><a href="overview.mp4#t=9" data-start="9">00:09 Method</a><a href="overview.mp4#t=106" data-start="106">01:46 Token selection</a><a href="overview.mp4#t=147" data-start="147">02:27 Results</a><a href="overview.mp4#t=175" data-start="175">02:55 Comparisons</a></div>
+</div></section>
+<section class="part" id="method"><h2>Method</h2><div>
+  <h3>Which tokens need a fresh computation?</h3>
+  <p>When an edit adds glasses, most of the background can stay the same. DiCa measures how far each token’s editing state has moved since the last full refresh. It updates the top <em>K</em> positions in both branches while keeping separate feature caches for the source and target.</p>
+  <a href="method.png"><img class="method" src="method.png" alt="Two flow branches share token locations ranked by displacement from the last full refresh" loading="lazy"></a>
+</div></section>
+<section class="part" id="results"><h2>Results</h2><div>
+  <h3>Fidelity at a fixed refresh budget</h3>
+  <p>With RAS, DiCa reduces latent mean squared error across all three modalities. The largest reduction occurs on video, where the error falls from 0.02699 to 0.00468.</p>
+  <table><caption>Latent MSE relative to uncached editing ↓</caption>
+    <thead><tr><th>Task</th><th>RAS</th><th>+ DiCa</th><th>Change</th></tr></thead>
+    <tbody><tr><th>Image</th><td>0.29901</td><td>0.14471</td><td>−51.6%</td></tr>
+    <tr><th>Video</th><td>0.02699</td><td>0.00468</td><td>−82.7%</td></tr>
+    <tr><th>Native 3D</th><td>1.83238</td><td>0.72113</td><td>−60.6%</td></tr></tbody>
+  </table>
+  <p class="detail">Table 2 in the <a href="DiCa.pdf#page=7">paper</a>. Each pair uses the same refresh schedule and budget. The paper also reports comparisons with ToCa, DuCa and BiGain.</p>
+</div></section>
+</article>
+<script src="examples.js" defer></script>
