@@ -54,6 +54,25 @@ structsvg:
       pages = {1--9},
       doi = {10.1145/3829340.3842365}
     }
+dica:
+  figure_alt: "Figure 1. DiCa refresh locations and comparisons across image, video and 3D editing."
+  figure_width: 1900
+  figure_height: 686
+  name: DiCa
+  subtitle: Displacement-Guided Caching for Multimodal Flow Editing
+  authors: Yubo Dong, Xu Jingran, Liang Zhang, Linjian Mo, Hehe Fan
+  venue: Preprint 2026
+  topic: Multimodal editing
+  summary: Displacement-Guided Caching for Multimodal Flow Editing
+  path: /dica/
+  links:
+  - label: Paper
+    url: https://cnsdqd-dyb.github.io/workshare/dica/DiCa.pdf
+  - label: Repository
+    url: https://github.com/cnsdqd-dyb/DiCa-Flow
+  - label: Video
+    url: https://cnsdqd-dyb.github.io/workshare/dica/#video
+  groups: acceleration
 superresearch:
   figure_alt: "Figure 2. Super Research benchmark construction, evaluation flow and metrics."
   figure_width: 1901

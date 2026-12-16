@@ -126,7 +126,7 @@ video {background:var(--ink);aspect-ratio:16/9}
 @media(max-width:410px){.mast .actions a:last-child {display:none}.rule>span {font-size:10px}.rule h2 {font-size:26px}}
 @media(prefers-reduced-motion:reduce){* {transition:none!important;scroll-behavior:auto!important}}
 
-@media(max-width:365px){.nav-dica{display:none}}
+@media(max-width:365px){.nav-featured{display:none}}
 
 /* Research index */
 .intro {position:relative;isolation:isolate;display:flex;align-items:center;min-height:375px;padding:52px 0 60px}

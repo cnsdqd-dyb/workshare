@@ -31,6 +31,6 @@ layout: portfolio
       {% if item[0] == page.project %}{% assign next_index = forloop.index %}{% endif %}
     {% endfor %}
     {% for item in site.data.research %}{% if forloop.index0 == next_index %}<a href="{{ item[1].path | relative_url }}">Next · {{ item[1].name }} →</a>{% endif %}{% endfor %}
-    {% if next_index == site.data.research.size %}<a href="{{ '/dica/' | relative_url }}">Next · DiCa →</a>{% endif %}
+    {% if next_index == site.data.research.size %}<a href="https://cnsdqd-dyb.github.io/MG4D/">Next · MG4D →</a>{% endif %}
   </div>
 </article>
